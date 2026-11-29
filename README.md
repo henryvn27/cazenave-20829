@@ -24,5 +24,3 @@
 ```sh
 python3 verify_cazenave_20829.py
 ```
-
-Henry directed the investigation; Zip (OpenAI) found the counterexample and developed the proof and checker.
