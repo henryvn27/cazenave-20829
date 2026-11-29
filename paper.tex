@@ -1,17 +1,18 @@
 \documentclass[10pt,a4paper]{article}
 \usepackage{lmodern}
-\pdfmapfile{=lm.map}
+\ifdefined\XeTeXrevision\else\ifdefined\pdfmapfile\pdfmapfile{=lm.map}\fi\fi
 \usepackage[margin=24mm]{geometry}
 \usepackage{amsmath,amssymb}
 \usepackage{tikz}
 \usepackage[hidelinks]{hyperref}
 
 \title{An eleven-vertex counterexample to Cazenave's\\ adjacency--Laplacian conjecture}
-\author{Research initiated by Henry Van Ness\\[-1pt]\small Counterexample and proof developed by Zip (OpenAI)}
+\author{Henry Van Ness}
 \date{28 November 2026}
 
 \begin{document}
 \maketitle
+\noindent{\small\itshape Driver: Zip (OpenAI).}\par\medskip
 \begin{abstract}
 Cazenave conjectured that the second-largest adjacency eigenvalue of a
 connected simple graph is at least two below its largest Laplacian
@@ -95,7 +96,7 @@ The accompanying Python checker uses only integers and rational
 arithmetic. It reconstructs the graph, verifies both quadratic forms
 and the two mixed products, and checks all eleven determinants. A separate Lean~4 formalization verifies that the same graph is connected
 and refutes the stated inequality, with the quantitative bound above.
-The \href{https://github.com/henryvn27/cazenave-20829-counterexample}{repository}
+The \href{https://github.com/henryvn27/cazenave-20829}{repository}
 contains both checkers and records the pinned Lean and Mathlib versions.
 No claim of external peer review or priority is made.
 

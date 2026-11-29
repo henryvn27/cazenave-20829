@@ -48,4 +48,4 @@ The Python checker uses only the standard library. To check the Lean proof with 
 
 ## Attribution
 
-Zip, an OpenAI assistant, found the counterexample and developed the proof and checker at Henry Van Ness’s request. No external peer review or claim of publication priority is asserted. The presentation and verification layout were inspired by [LuminaBench’s solved-conjectures collection](https://github.com/LuminaBench/solved-conjectures); this is a different result.
+Henry Van Ness directed the investigation. Zip (OpenAI) found the counterexample and developed the proof and checker. No external peer review or claim of publication priority is asserted. The presentation and verification layout were inspired by [LuminaBench’s solved-conjectures collection](https://github.com/LuminaBench/solved-conjectures); this is a different result.
