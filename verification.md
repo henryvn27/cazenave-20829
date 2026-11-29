@@ -35,3 +35,9 @@ The check succeeded with warnings treated as errors. [Recorded axiom output](ver
 ## Scope
 
 The Lean proof and Python checker are separate verification paths; neither is a claim of independent human review. No public priority claim or external peer review is asserted.
+
+## Independent AI check
+
+Henry ran Gemini 4 Hydrogen on High in a fresh chat with the conjecture statement and edge list, but without the proof. Its separate argument used the two local antisymmetric modes and then split their orthogonal complement by reflection. The even and odd adjacency blocks each have an eigenvalue above 21/8, and all Laplacian eigenvalues are below 231/50. Thus μ₁ − λ₂ < 399/200 = 1.995 < 2.
+
+We recomputed the characteristic polynomials and the rational sign checks. Hydrogen could not access the original manuscript or execute code in that chat. We separately checked the original statement against §7. This was an independent AI check, not peer review.
