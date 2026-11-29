@@ -21,6 +21,14 @@ Cazenave’s claim was that the second-largest adjacency eigenvalue λ₂ is at 
 
 Both bounds are rational. The lower bound uses two explicit vectors. The upper bound checks that all eleven leading principal minors of 37I − 8L are positive. The PDF derives both and explains why they settle the conjecture.
 
+## Paper
+
+[Read the full two-page PDF](cazenave_20829_disproof.pdf)
+
+<a href="cazenave_20829_disproof.pdf">
+  <img src="figures/paper-first-page.png" width="570" alt="First page of the proof paper. Open the full PDF.">
+</a>
+
 ## Verification ledger
 
 | Evidence | What it checks |
