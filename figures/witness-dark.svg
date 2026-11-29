@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="568" height="138" viewBox="0 0 568 138" role="img" aria-labelledby="desc">
+  <desc id="desc">Two copies of K4 with one edge removed from each, joined by the four-edge path 0–8–9–10–4.</desc>
+  <g fill="none" stroke="#d1d9e0" stroke-width="1.4">
+    <line data-edge="0-2" x1="144" y1="68" x2="86" y2="28"/>
+    <line data-edge="0-3" x1="144" y1="68" x2="86" y2="108"/>
+    <line data-edge="1-2" x1="28" y1="68" x2="86" y2="28"/>
+    <line data-edge="1-3" x1="28" y1="68" x2="86" y2="108"/>
+    <line data-edge="2-3" x1="86" y1="28" x2="86" y2="108"/>
+    <line data-edge="4-6" x1="424" y1="68" x2="482" y2="28"/>
+    <line data-edge="4-7" x1="424" y1="68" x2="482" y2="108"/>
+    <line data-edge="5-6" x1="540" y1="68" x2="482" y2="28"/>
+    <line data-edge="5-7" x1="540" y1="68" x2="482" y2="108"/>
+    <line data-edge="6-7" x1="482" y1="28" x2="482" y2="108"/>
+    <line data-edge="0-8" x1="144" y1="68" x2="214" y2="68"/>
+    <line data-edge="8-9" x1="214" y1="68" x2="284" y2="68"/>
+    <line data-edge="9-10" x1="284" y1="68" x2="354" y2="68"/>
+    <line data-edge="10-4" x1="354" y1="68" x2="424" y2="68"/>
+  </g>
+  <g fill="#d1d9e0">
+    <circle data-vertex="0" cx="144" cy="68" r="3.4"/>
+    <circle data-vertex="1" cx="28" cy="68" r="3.4"/>
+    <circle data-vertex="2" cx="86" cy="28" r="3.4"/>
+    <circle data-vertex="3" cx="86" cy="108" r="3.4"/>
+    <circle data-vertex="4" cx="424" cy="68" r="3.4"/>
+    <circle data-vertex="5" cx="540" cy="68" r="3.4"/>
+    <circle data-vertex="6" cx="482" cy="28" r="3.4"/>
+    <circle data-vertex="7" cx="482" cy="108" r="3.4"/>
+    <circle data-vertex="8" cx="214" cy="68" r="3.4"/>
+    <circle data-vertex="9" cx="284" cy="68" r="3.4"/>
+    <circle data-vertex="10" cx="354" cy="68" r="3.4"/>
+  </g>
+  <g fill="#d1d9e0" font-family="Georgia, serif" font-size="15" text-anchor="middle">
+    <text x="144" y="91">0</text>
+    <text x="16" y="72">1</text>
+    <text x="81" y="15">2</text>
+    <text x="81" y="128">3</text>
+    <text x="424" y="91">4</text>
+    <text x="552" y="72">5</text>
+    <text x="487" y="15">6</text>
+    <text x="487" y="128">7</text>
+    <text x="214" y="91">8</text>
+    <text x="284" y="91">9</text>
+    <text x="354" y="91">10</text>
+  </g>
+</svg>

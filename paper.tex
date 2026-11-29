@@ -1,0 +1,109 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage{lmodern}
+\pdfmapfile{=lm.map}
+\usepackage[margin=24mm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usepackage[hidelinks]{hyperref}
+
+\title{An eleven-vertex counterexample to Cazenave's\\ adjacency--Laplacian conjecture}
+\author{Research initiated by Henry Van Ness\\[-1pt]\small Counterexample and proof developed by Zip (OpenAI)}
+\date{28 November 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+Cazenave conjectured that the second-largest adjacency eigenvalue of a
+connected simple graph is at least two below its largest Laplacian
+eigenvalue. We give an eleven-vertex counterexample: two copies of
+\(K_4\) with one edge deleted in each, joined by a four-edge path.
+Two rational bounds certify a violation greater than \(13/888\).
+\end{abstract}
+
+\section*{The statement and the graph}
+Write \(\lambda_2(G)\) for the second-largest eigenvalue, with
+multiplicity, of the ordinary adjacency matrix \(A\), and
+\(\mu_1(G)\) for the largest eigenvalue of the ordinary Laplacian
+\(L=D-A\), with \(D\) the diagonal degree matrix. Conjecture~2 (\#20829)
+of Cazenave~\cite{cazenave} asserts that
+\[
+  \lambda_2(G)\leq \mu_1(G)-2
+\]
+for every finite connected simple graph with at least two vertices.
+
+Take complete graphs on \(\{0,1,2,3\}\) and \(\{4,5,6,7\}\).
+Delete edges \(01\) and \(45\), and join \(0\) to \(4\) by the path
+\(0-8-9-10-4\). There are no other edges. The resulting graph is simple
+and connected, with \(11\) vertices and \(14\) edges.
+
+
+\begin{center}
+\begin{tikzpicture}[x=1.05cm,y=0.75cm, every node/.style={font=\small}]
+  \foreach \u/\x/\y in {0/2/0,1/0/0,2/1/0.9,3/1/-0.9,4/6/0,5/8/0,6/7/0.9,7/7/-0.9,8/3/0,9/4/0,10/5/0}
+    \coordinate (v\u) at (\x,\y);
+  \foreach \u/\v in {0/2,0/3,1/2,1/3,2/3,4/6,4/7,5/6,5/7,6/7,0/8,8/9,9/10,10/4}
+    \draw[semithick] (v\u) -- (v\v);
+  \foreach \u in {0,...,10}
+    \node[draw,circle,fill=white,inner sep=0pt,minimum size=14pt] at (v\u) {\u};
+\end{tikzpicture}\\[3pt]
+{\small Figure 1. The two diamonds are joined by the path \(0-8-9-10-4\).}
+\end{center}
+
+\section*{A lower bound on \(\lambda_2\)}
+Let \(U\) have columns \(u\) and \(v\) in vertex order \(0,\dots,10\):
+\[
+\begin{aligned}
+u &= (7,6,8,8,0,0,0,0,3,0,0)^{\mathsf T},\\
+v &= (0,0,0,0,7,6,8,8,0,0,3)^{\mathsf T}.
+\end{aligned}
+\]
+There is no overlap or edge between their supports, so the two mixed
+products \(u^{\mathsf T}v\) and \(u^{\mathsf T}Av\) vanish.
+Each column has squared norm \(7^2+6^2+2\cdot8^2+3^2=222\).
+Each has adjacency quadratic form
+\(2(2\cdot7\cdot8+2\cdot6\cdot8+8^2+7\cdot3)=586\).
+Thus
+\[
+U^{\mathsf T}U=222 I_2,\qquad U^{\mathsf T}AU=586 I_2.
+\]
+Every nonzero vector in the two-dimensional column space of \(U\)
+has Rayleigh quotient \(293/111\). The Courant--Fischer max--min
+principle therefore gives \(\lambda_2(G)\geq293/111\).
+
+\newpage
+\section*{An upper bound on \(\mu_1\)}
+The leading principal minors of \(B=37 I_{11}-8L\), in increasing order,
+are listed below. The checker recomputes them by fraction-free integer
+elimination.
+\[
+\begin{gathered}
+13,\quad 273,\quad 1\,373,\quad 6\,905,\quad 89\,765,\quad 1\,885\,065,\\
+9\,480\,565,\quad 47\,679\,025,\quad 309\,654\,725,\quad
+3\,451\,291\,625,\quad 2\,596\,749\,725.
+\end{gathered}
+\]
+All are positive. By Sylvester's criterion \(B\) is positive definite,
+so \(\mu_1(G)<37/8\). The two bounds give
+\[
+  \lambda_2(G)-(\mu_1(G)-2)>
+  \frac{293}{111}-\frac{21}{8}=\frac{13}{888}>0.
+\]
+This disproves Conjecture~2 in its stated domain.
+
+\section*{Verification}
+The accompanying Python checker uses only integers and rational
+arithmetic. It reconstructs the graph, verifies both quadratic forms
+and the two mixed products, and checks all eleven determinants. A separate Lean~4 formalization verifies that the same graph is connected
+and refutes the stated inequality, with the quantitative bound above.
+The \href{https://github.com/henryvn27/cazenave-20829-counterexample}{repository}
+contains both checkers and records the pinned Lean and Mathlib versions.
+No claim of external peer review or priority is made.
+
+\begin{thebibliography}{1}
+\bibitem{cazenave}
+T.~Cazenave, \emph{Lemmas and Conjectures in Spectral Graph Theory},
+arXiv:2611.03879v1 (2026), Section~7, Conjecture~2.
+\href{https://arxiv.org/html/2611.03879v1\#S7}{Original statement}.
+\end{thebibliography}
+
+\end{document}

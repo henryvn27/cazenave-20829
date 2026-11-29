@@ -1,0 +1,2 @@
+'Cazenave20829.quantitative_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cazenave20829.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
