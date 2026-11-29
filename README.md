@@ -11,11 +11,11 @@
 
 ## Paper
 
-[Open the PDF](cazenave_20829_disproof.pdf)
+[Open the PDF](https://github.com/henryvn27/cazenave-20829/blob/8855baa1d644f3a18aedff1daf022f85f9d4f71f/cazenave_20829_disproof.pdf)
 
-[![Page 1: The graph and the lower bound](figures/paper-1.png)](cazenave_20829_disproof.pdf)
+[![Page 1: The graph and the lower bound](https://raw.githubusercontent.com/henryvn27/cazenave-20829/8855baa1d644f3a18aedff1daf022f85f9d4f71f/figures/paper-1.png)](https://github.com/henryvn27/cazenave-20829/blob/8855baa1d644f3a18aedff1daf022f85f9d4f71f/cazenave_20829_disproof.pdf)
 
-[![Page 2: The upper bound and conclusion](figures/paper-2.png)](cazenave_20829_disproof.pdf)
+[![Page 2: The upper bound and conclusion](https://raw.githubusercontent.com/henryvn27/cazenave-20829/8855baa1d644f3a18aedff1daf022f85f9d4f71f/figures/paper-2.png)](https://github.com/henryvn27/cazenave-20829/blob/8855baa1d644f3a18aedff1daf022f85f9d4f71f/cazenave_20829_disproof.pdf)
 
 ## Check the proof
 
